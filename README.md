@@ -11,3 +11,14 @@ Static shop design preview. No framework.
 - `_headers`: keeps the site out of search engines until launch
 
 Checkout and sign-in are not connected. Orobaa's permission is needed before its photos and product information are used publicly.
+
+## Hosting
+
+Cloudflare Workers, published by Workers Builds from `main`.
+
+| Setting | Value |
+| --- | --- |
+| Name | `soft-earth` (must match `cloudflare.config.ts`) |
+| Production branch | `main` |
+| Build command | `npm run build` |
+| Deploy command | `npx cf deploy ./dist` |

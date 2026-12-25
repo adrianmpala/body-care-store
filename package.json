@@ -1,8 +1,12 @@
 {
-  "name": "body-care-store",
+  "name": "soft-earth",
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node build.mjs"
+    "build": "node build.mjs",
+    "deploy": "npm run build && cf deploy ./dist"
+  },
+  "devDependencies": {
+    "cf": "^1.4.0"
   }
 }
